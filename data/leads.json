@@ -1,5 +1,31 @@
 [
 {
+"id": "6c2cf4af7c",
+"name": "Deck",
+"niche": "restaurant",
+"sub": "Restaurant",
+"cat": "Restaurant",
+"city": "Bristol",
+"market": "UK",
+"phone": "447787235523",
+"fb": null,
+"addr": "365 Gloucester Road, Horfield, Bristol",
+"hours": "Mo-Fr 07:00-18:00; Sa 08:00-18:00; Su 09:00-17:00",
+"lat": 51.4827715,
+"lon": -2.5870637,
+"live": true,
+"found": "2026-12-22",
+"email_checked": "2026-12-22",
+"url": "https://naemstudio.github.io/d/bristol-deck-6c2cf/",
+"url5": "https://naemstudio.github.io/d/bristol-deck-6c2cf/pro/",
+"ver": "13",
+"pitch": "Hello, quick question, does Deck have its own website? We're Naem Studio, we build websites for local businesses. We couldn't find one online, so we made a quick demo where guests can see your timings and order or book a table on WhatsApp:\n1-page: https://naemstudio.github.io/d/bristol-deck-6c2cf/\n5-page: https://naemstudio.github.io/d/bristol-deck-6c2cf/pro/\nIf you like one, we can finish it with your real photos and details: £79 for the 1-page or £199 for the 5-page. Happy to change anything first, no pressure at all.\nA proper website builds trust and brings you new customers who search online before they visit.",
+"channels": [
+"wa"
+],
+"wa": "https://wa.me/447787235523?text=Hello%2C%20quick%20question%2C%20does%20Deck%20have%20its%20own%20website%3F%20We%27re%20Naem%20Studio%2C%20we%20build%20websites%20for%20local%20businesses.%20We%20couldn%27t%20find%20one%20online%2C%20so%20we%20made%20a%20quick%20demo%20where%20guests%20can%20see%20your%20timings%20and%20order%20or%20book%20a%20table%20on%20WhatsApp%3A%0A1-page%3A%20https%3A//naemstudio.github.io/d/bristol-deck-6c2cf/%0A5-page%3A%20https%3A//naemstudio.github.io/d/bristol-deck-6c2cf/pro/%0AIf%20you%20like%20one%2C%20we%20can%20finish%20it%20with%20your%20real%20photos%20and%20details%3A%20%C2%A379%20for%20the%201-page%20or%20%C2%A3199%20for%20the%205-page.%20Happy%20to%20change%20anything%20first%2C%20no%20pressure%20at%20all.%0AA%20proper%20website%20builds%20trust%20and%20brings%20you%20new%20customers%20who%20search%20online%20before%20they%20visit."
+},
+{
 "id": "0aafcf0ae0",
 "name": "Our Way Barber Studio",
 "niche": "salon",
